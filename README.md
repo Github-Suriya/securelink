@@ -1,5 +1,8 @@
 # SecureLink
 
+[![CI](https://github.com/Github-Suriya/securelink/actions/workflows/ci.yml/badge.svg)](https://github.com/Github-Suriya/securelink/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 **SecureLink** is a lightweight, framework-agnostic PHP package that allows you to create temporary, self-expiring links. These links can expire based on time or number of clicks, making it ideal for securely sharing sensitive content or granting temporary access.
 
 ---
